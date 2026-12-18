@@ -44,7 +44,7 @@ print(me.open_to())  # AI/ML & GenAI internships 🚀
 
 ---
 
-## 🛡️ Featured: Sentinel-AI
+## 🛡️ Featured: Vigil
 
 **A self-healing ML platform.** It watches a production model, figures out whether incoming data drift actually hurts predictions, retrains only when it matters, and uses an LLM to explain every decision in plain English.
 
